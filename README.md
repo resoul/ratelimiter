@@ -1,7 +1,3 @@
-# Cache
-
-Simple cache system.
-
 ## Requirements
 
 - PHP 7.4+
